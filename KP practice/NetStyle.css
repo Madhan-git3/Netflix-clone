@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    color: white;
+}
+body{
+    background-color: black;
+}
+#netflixlogo {
+    width: 120px;
+}
+
+.container {
+    width: 100%;
+    height: 85vh;
+    position: relative;
+    background-color: rgb(0, 0, 0);
+    z-index: 10;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+
+.container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('./netbg.jpg') no-repeat center center;
+    background-size: cover;
+    opacity: 0.3;
+    z-index: -1;
+}
+
+.container .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80vw;
+    max-width: 1200px;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 20;
+    margin-top: 20px;
+}
+
+.login {
+    display: flex;
+    gap: 20px;
+}
+
+.btntrans,
+.btnredbtn {
+    width: fit-content;
+    padding: 5px 13px;
+    border-radius: 5px;
+}
+
+.btntrans {
+    background-color: color(srgb 0.0714 0.0665 0.0623);
+    color: white;
+    border: 1px solid color(srgb 0.3725 0.3726 0.3683);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    font-size: 17px;
+}
+
+#lang {
+    font-size: 20px;
+}
+
+.btnredbtn {
+    border: none;
+    background-color: color(srgb 0.8977 0.0325 0.0815);
+    color: white;
+    font-weight: bolder;
+    font-size: 17px;
+    transition: all 0.3s ease;
+}
+.btnredbtn:hover{
+    background-color: color(srgb 0.77 0.0325 0.0815);
+}
+.matter {
+    text-align: center;
+    width: 600px;
+    height: 25vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: 10;
+    color: white;
+    margin: 10px auto;
+}
+
+#firstchild {
+    font-weight: 900;
+    font-size: 58px;
+}
+
+#secondchild {
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.emailTaking {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    margin-top: 30px;
+}
+
+#email {
+    width: 370px;
+    height: 45px;
+    border: 1px solid color(srgb 0.3725 0.3726 0.3683);
+    background-color: transparent;
+    border-radius: 6px;
+    padding: 10px;
+}
+
+#getstarted {
+    background-color: color(srgb 0.8977 0.0325 0.0815);
+    font-weight: bold;
+    color: white;
+    font-size: 20px;
+    padding: 12px 20px;
+    border-radius: 6px;
+    border: none;
+    transition: all 0.3s ease;
+}
+#getstarted:hover{
+    background-color: color(srgb 0.77 0.0325 0.0815);
+}
+/*  */
+.trending {
+    background: radial-gradient(50% 500% at 50% -420%,
+            rgba(64, 97, 231, 0.4) 80%,
+            rgba(0, 0, 0, 0.1) 100%), black;
+    position: absolute;
+    width: 100%;
+    height: 120px;
+    bottom: -120px;
+    border-radius: 100%;
+}
+
+.trending::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(to right,
+            rgba(33, 13, 22, 1) 16%,
+            rgba(184, 40, 105, 1),
+            rgba(229, 9, 20, 1),
+            rgba(184, 40, 105, 1),
+            rgba(33, 13, 22, 1) 84%);
+    width: 80%;
+    height: 7px;
+    border-radius: 50%;
+    z-index: 2;
+}
+ #h2head{
+    color: white;
+    margin-left: 100px;
+    margin-top: 15px;
+    position: relative;
+    z-index: 10;
+ }
+.movies{
+    color: white;
+    padding: 0px 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 83%;
+    overflow: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    margin: 0px auto;
+    z-index: 10;
+}
+.movies ul{
+    display: flex;
+    padding: 10px 10px;
+    gap: 5px;
+    position: relative;
+    z-index: 100;
+}
+.movies ul li{
+    list-style: none;
+}
+.movielist1{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABTixI7Cz0HVkuB1KQvyT9xedX83h2ob_PwNRW74psOcCGFKugKnc9ErhsaNh6JyyjGFS7ZLrxafx7yAkgdqlsT2kP9b0oGHIRnY.jpg?r=a92");
+}
+.movielist2{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABZMosKxdFgxev7W1YxooOu2wL_Kc3LwyYduCJ8nKme-kSdFXzCIRaMV4kYchreILRl6izcs-TrvJJCatDPe_vPwJ-wR6Zjk6yHTOXTM767pKfIrjgSGm5iTT5QFzgN6xjheO.jpg?r=06c");
+}
+.movielist3{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABdtI3qpl44Mqt3cF7fLUeETUD2gmqPcRyZltCa4p2nJhI04eMY8JQ-mP4gqNZEc2ORSotMR3FJgelqWI29fe_k_2c3koayQSnCo.jpg?r=e1d");
+}
+.movielist4{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABbZDakL7B7gFm7kcXQq_hxcJuDpHT8ayaajaSyJOeNpfiEIIVlB7P5QvlWStSGL2kfLtPXdhLUUovsIJ3WVtNZlktUfVAMf4R-g.jpg?r=4bd");
+}
+.movielist5{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABX_xNOTBmGu3FZRr6uHRjt3XCQ0dvrWRpoxG6bM0pvzWyd0RmEM0nE6zC_dL2mSOxnDH35pNkSGSEQImCrYiHvRe83p0HqknTms.jpg?r=de2");
+}
+.movielist6{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABUEGRIx8pMkzIHvS6XmVZgzHYZMG2dIBRVOVc3UXSqbxdOEjKzVBpEWQMUAnSyYy8jTsT6z7eIevymQ1FUCKMQa8UJGMD51Z_noJTVhLAwNamAYy4Iyxhh4gY-cjE0l-skj_.jpg?r=e02");
+}
+.movielist7{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABYGTGD-fxq0DEV1gNw-skG1_on4ZqYHYWgmiglVmf-l445vJs-lHgrjJ0SF11rpCQbm4jZx60OfB-w3pLtc8Y3ojBuleqdHUP18.jpg?r=bf7");
+}
+.movielist8{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABfKCwYHqXOc7NoyvDKbGwyaMu4d6MYicQZdhKhDBT9U0VvtYkjgZ2-0_i-7Vxa7Ao8hhLGNljeuzNdaikzp2kgkCpz63AuqnIUw.jpg?r=680");
+}
+.movielist9{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABZs4GW3WDVsjXWM20j8LvVzDMV-rHCT77eb1VVXtATBzEivjiK9_mKgKl3tiHXwZ-9Bzl7hUoIodArSOU7e-c7y7WDmy9aV0RwZEWzmqFdJGwO8RvP9el-x-a5WdISIkX4vG.jpg?r=e48");
+}
+.movielist10{
+    background-image: url("https://occ-0-3215-3662.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABVIXwU97bc1M-8NWuaiMQcrbNZMsG5gxGA9pAQakEcwa8_nel_9EfL9dbt5O7fbprc9Udp0enwYKpZIreIboRBybE_r4kDy4L-VohacrrgkhKg5zuMDnPCb55EAYE_dhXRm4.jpg?r=dfc");
+}
+.movies ul li{
+    width: 200px;
+    height: 250px;
+    margin: 10px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+.movies ul li:hover{
+    transform: scale(1.04);
+}
+.textborder{
+    font-size: 100px;
+    font-weight: bolder;
+    color: black;
+    -webkit-text-stroke: 2px white;
+    position: relative;
+    top: 140px;
+    left: -10px;
+    text-shadow: 0 1px 20px black;
+}
+.more{
+    margin: 10px;
+}
+.more ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.more ul li{
+    list-style: none;
+    width: 290px;
+    height: 300px;
+    background: linear-gradient(to bottom, color(srgb 0.101 0.1263 0.26), color(srgb 0.1203 0.0766 0.1455));
+    margin: 0px 10px;
+    border-radius: 10px;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.more p{
+    margin: 20px 0px;
+}
+.more svg{
+    margin-left: auto;
+}
+.faq {
+    margin: 10px auto;
+    width: 85%;
+    color: white;
+    
+}
+
+.faq ul {
+    margin: 10px auto;
+    width: 100%; 
+    padding: 0; 
+}
+
+.faq ul li {
+    width: 100%; 
+    color: white;
+    list-style: none;
+    height: max-content;
+    padding: 20px;
+    /* margin: 10px 0px; */
+    background-color: rgb(45, 45, 45); 
+    font-size: 25px;
+    transition: all 0.3s ease;
+}
+.list1:hover{
+    background-color: color(srgb 0.2549 0.2549 0.2549);
+}
+.faq span{
+    font-size: 25px;
+}
+.list1{
+    margin: 5px 0px 5px 0px;
+}
+.visiblefaq{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.hiddenfaq{
+    display: none;
+    color: white;
+    background-color: rgb(45, 45, 45);
+    /* margin: 1px 0px 5px 0px; */
+    transition: all 0.3s ease;
+}
+.hiddenfaq.expanded {
+    display: block;
+    transition: all 0.3s ease;
+}
+.lastemail{
+    width: 83%;
+    margin: 35px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+.lastemail .mail{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#email2 {
+    width: 570px;
+    height: 45px;
+    border: 1px solid color(srgb 0.3725 0.3726 0.3683);
+    background-color: transparent;
+    border-radius: 6px;
+    padding: 10px;
+}
+.footer {
+    width: 83%;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    padding: 20px 0px;
+    height: auto; 
+}
+
+.footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer ul li {
+    margin-bottom: 10px; 
+}
+
+.footer ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.footer ul li a:hover {
+    opacity: 1;
+}
+#lastpara{
+    margin: 10px 100px;
+}
+.last{
+    margin: 10px 100px;
+    gap: 20px;
+}
+#netindia{
+    margin-top: 20px;
+    opacity: 0.8;
+}
+.material-symbols-outlined:hover,button:hover{
+    cursor: pointer;
+}
